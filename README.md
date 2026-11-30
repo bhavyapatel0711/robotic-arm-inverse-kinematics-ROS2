@@ -2,6 +2,8 @@
 
 A Gazebo tabletop manipulator controlled by `gz_ros2_control` and a joint trajectory controller. The Python inverse-kinematics node converts a target tool position into shoulder, elbow, wrist and gripper joint commands.
 
+Completed as part of [WinteROS 2025](https://gymkhana.iitb.ac.in/instiapp/event/winteros-bootcamp--electronics-and-robotics-club-c538d1c6), a ROS bootcamp conducted by the Electronics and Robotics Club (ERC), IIT Bombay. Package and model provenance is documented in [Attribution](docs/ATTRIBUTION.md).
+
 ![Arm moved to an inverse-kinematics pose above the tabletop](docs/evidence/arm-ik-pose.png)
 
 This screenshot was captured after the standalone `inverse_kinematics` node published its joint target. Gazebo reported `arm_controller` configured and active. The image demonstrates the posed arm, not an autonomous object pickup; the complete pickup is documented in the separate final-project repository.
