@@ -1,4 +1,4 @@
-# ROS 2 Robotic Arm and Inverse Kinematics
+# Robotic Arm Inverse Kinematics ROS2
 
 A Gazebo tabletop manipulator controlled by `gz_ros2_control` and a joint trajectory controller. The Python inverse-kinematics node converts a target tool position into shoulder, elbow, wrist and gripper joint commands.
 
@@ -12,7 +12,7 @@ This screenshot was captured after the standalone `inverse_kinematics` node publ
 - `src/erc_ros2_simple_arm_py`: IK calculation, joint-command example and pickup-development node.
 - `models/`: offline tabletop objects referenced by the world.
 
-This is an independent ROS workspace. The final mobile manipulator reuses the arm Python package but has a different integrated robot model and launch.
+This is an independent ROS workspace. [ROS2 Autonomous Pickup and Exploration](https://github.com/bhavyapatel0711/ROS2-autonomous-pickup-and-exploration) reuses the arm Python package with a different integrated robot model and launch.
 
 ## Requirements and build
 
